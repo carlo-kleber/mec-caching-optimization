@@ -1,0 +1,38 @@
+CSV 720 raw 720 raw duplicate 0 CSV duplicate 0
+raw duplicate conflicts 0
+raw unique 720
+raw merge {'both': 720, 'left_only': 0, 'right_only': 0}
+raw mismatch instance_sha256 0
+raw mismatch valid 0
+raw mismatch requests 0
+raw mismatch delay_s 0
+raw mismatch traffic_Gbit 0
+raw mismatch hit_pct 0
+raw mismatch max_storage_Gbit 0
+raw mismatch max_link_util 0
+raw mismatch seconds 0
+grid {2: 360} hash mismatch 0
+valid               sum  count
+method                  
+DEPO-V4       338    360
+GRASP-repair  281    360
+metrics missing {'delay_s': 0, 'traffic_Gbit': 0, 'hit_pct': 0, 'max_storage_Gbit': 0, 'max_link_util': 0}
+ranges {'delay_s': {'min': 7.394598984771573, 'max': 12.35285587044534}, 'traffic_Gbit': {'min': 0.0, 'max': 192441.296}, 'hit_pct': {'min': 56.03217158176944, 'max': 100.0}, 'max_storage_Gbit': {'min': 40.768, 'max': 81.92000000000002}, 'max_link_util': {'min': 0.0, 'max': 1.0}}
+zero traffic conflict 0
+remote minimum violation 0
+ILP 45 duplicates 0
+ILP hashes mismatch 0
+ILP status {(0, 0.0): 2, (0, 1.0): 17, (1, nan): 26}
+bound violations 0
+ILP metric valid 39
+raw ILP count 48
+ILP raw merge {'both': 45, 'left_only': 0, 'right_only': 0}
+ILP raw mismatch sha256 0
+ILP raw mismatch stage1_status 0
+ILP raw mismatch stage2_status 0
+ILP raw mismatch delay_lower_bound_s 0
+ILP raw mismatch delay_s 0
+ILP raw mismatch traffic_Gbit 0
+ILP raw mismatch depo_delay_s 0
+ILP raw mismatch grasp_delay_s 0
+Scope: record-level audit only. No placements or assignment matrices in archived records; independent revalidation of every solution is not possible without replay. No optimization runs performed. ILP pilot.py differs from campaign pilot.py by added solver diagnostic fields. Timing from concurrent processes is not a controlled benchmark. total_requests in campaign counts full catalog demand; requests counts selected requests. Fixed windows are assumptions. Historical reproduction is not established.

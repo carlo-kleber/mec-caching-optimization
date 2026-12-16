@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite these reproducibility materials and the associated manuscript."
+title: "Multi-Objective Optimization and Heuristics for Multimedia Caching and Delivery in MEC-Enabled 5G Networks"
+type: software
+authors:
+  - given-names: "Rodrigo A. C."
+    family-names: "da Silva"
+  - given-names: "Carlo Kleber"
+    family-names: "da S. Rodrigues"
+  - given-names: "Vladimir"
+    family-names: "Rocha"
+repository-code: "https://github.com/carlo-kleber/mec-caching-optimization"
+license: MIT
+version: "1.0.0"

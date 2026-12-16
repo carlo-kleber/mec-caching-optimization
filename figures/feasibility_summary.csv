@@ -1,0 +1,9 @@
+topology,window,method,sum,count
+1,600,DEPO-V4,78,90
+1,600,GRASP-repair,63,90
+1,3600,DEPO-V4,90,90
+1,3600,GRASP-repair,90,90
+2,600,DEPO-V4,80,90
+2,600,GRASP-repair,50,90
+2,3600,DEPO-V4,90,90
+2,3600,GRASP-repair,78,90
